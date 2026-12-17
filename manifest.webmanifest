@@ -1,0 +1,18 @@
+{
+  "name": "Sir. Ahmed Samir — جداول امتحانات 2027",
+  "short_name": "جداول 2027",
+  "description": "جداول امتحانات نصف العام 2026/2027 وتقويم يناير مع Sir. Ahmed Samir",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1c0509",
+  "theme_color": "#2a0810",
+  "icons": [
+    { "src": "images/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "images/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "images/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
